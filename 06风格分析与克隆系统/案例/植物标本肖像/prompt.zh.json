@@ -1,0 +1,108 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "package_kind": "template",
+    "task_id": "T-BOTANICAL-EDITORIAL-01",
+    "mode": "apply",
+    "style_ref": {
+      "id": "SP-BOTANICAL-EDITORIAL-01",
+      "version": "1.0"
+    },
+    "required_rule_ids": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06"
+    ],
+    "variables": [
+      "portrait",
+      "gaze_anchor",
+      "dark_botanical",
+      "light_flower",
+      "crop_layout"
+    ],
+    "language": "zh"
+  },
+  "style": [
+    {
+      "id": "S01",
+      "priority": "must",
+      "rule_id": "R01",
+      "text": "用一张连续的灰阶特写承载人像，在暖奶油纸上局部裁切。至少一眼清晰，面部关键结构仍能连读。"
+    },
+    {
+      "id": "S02",
+      "priority": "must",
+      "rule_id": "R02",
+      "text": "以炭灰为主色、低饱和橄榄绿为植物辅色，用少量不等大的橙黄平面矩形点亮接缝与边缘。亮色远离眼部。"
+    },
+    {
+      "id": "S03",
+      "priority": "must",
+      "rule_id": "R03",
+      "text": "用错位的硬边矩形和纸色细缝切开少数区域。让一两处发丝、叶片或花瓣越界，再留出明显的纸面空隙。"
+    },
+    {
+      "id": "S04",
+      "priority": "must",
+      "rule_id": "R04",
+      "text": "保留自然光下的皮肤细纹、发丝和花瓣纹理，并统一细哑颗粒感。图形叠层平整，细网格只在局部暗区显现。"
+    },
+    {
+      "id": "S05",
+      "priority": "must",
+      "rule_id": "R05",
+      "text": "把深色复杂枝叶做成一个局部细节簇，另用一朵相对浅、外形清楚的花做跨缝次焦点。花材服从眼神和四级尺度。"
+    },
+    {
+      "id": "S06",
+      "priority": "must",
+      "rule_id": "R06",
+      "text": "用宽松纸边和低对比页脚托住密集照片。视觉顺序是眼神、花卉、色块和细网格，档案短线保持最小尺度。"
+    }
+  ],
+  "character": [
+    {
+      "id": "C01",
+      "priority": "must",
+      "rule_id": null,
+      "text": "描绘 {{portrait}}，以 {{gaze_anchor}} 作为第一眼焦点。"
+    }
+  ],
+  "environment": [
+    {
+      "id": "E01",
+      "priority": "must",
+      "rule_id": null,
+      "text": "用 {{dark_botanical}} 承担较密暗插片，用 {{light_flower}} 承担跨缝浅色焦点。"
+    }
+  ],
+  "narrative": [
+    {
+      "id": "N01",
+      "priority": "must",
+      "rule_id": null,
+      "text": "按 {{crop_layout}} 重排矩形裁切、纸缝和越界边缘。"
+    }
+  ],
+  "mood": [],
+  "technical": {
+    "delivery": {
+      "aspect_ratio": "3:4",
+      "quantity": 1,
+      "format": "PNG",
+      "text_mode": "none",
+      "exact_text": []
+    },
+    "instructions": [
+      {
+        "id": "T01",
+        "priority": "must",
+        "rule_id": null,
+        "text": "页脚可用低对比的抽象细线与短条纹。避免大标题、可读标识、真实条码、签名和水印。"
+      }
+    ]
+  }
+}

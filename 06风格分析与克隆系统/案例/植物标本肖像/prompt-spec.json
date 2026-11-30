@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "package_kind": "template",
+  "task_id": "T-BOTANICAL-EDITORIAL-01",
+  "mode": "apply",
+  "style_ref": {
+    "id": "SP-BOTANICAL-EDITORIAL-01",
+    "version": "1.0"
+  },
+  "required_rule_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06"
+  ],
+  "variables": [
+    "portrait",
+    "gaze_anchor",
+    "dark_botanical",
+    "light_flower",
+    "crop_layout"
+  ],
+  "delivery": {
+    "aspect_ratio": "3:4",
+    "quantity": 1,
+    "format": "PNG",
+    "text_mode": "none",
+    "exact_text": []
+  },
+  "clauses": [
+    {
+      "id": "S01",
+      "section": "style",
+      "priority": "must",
+      "rule_id": "R01",
+      "zh": "用一张连续的灰阶特写承载人像，在暖奶油纸上局部裁切。至少一眼清晰，面部关键结构仍能连读。",
+      "en": "Build the portrait from one continuous grayscale close-up on warm ivory paper. Keep at least one eye clear and the major facial features readable across the crops."
+    },
+    {
+      "id": "S02",
+      "section": "style",
+      "priority": "must",
+      "rule_id": "R02",
+      "zh": "以炭灰为主色、低饱和橄榄绿为植物辅色，用少量不等大的橙黄平面矩形点亮接缝与边缘。亮色远离眼部。",
+      "en": "Use charcoal grayscale as the dominant palette and muted olive as the botanical secondary. Place a few unequal, flat orange and amber rectangles near seams and edges, clear of the eyes."
+    },
+    {
+      "id": "S03",
+      "section": "style",
+      "priority": "must",
+      "rule_id": "R03",
+      "zh": "用错位的硬边矩形和纸色细缝切开少数区域。让一两处发丝、叶片或花瓣越界，再留出明显的纸面空隙。",
+      "en": "Use offset hard-edged rectangles and a narrow ivory slit to interrupt selected areas. Let one or two strands, leaves or petals escape the boundary, and leave clear areas of exposed stock."
+    },
+    {
+      "id": "S04",
+      "section": "style",
+      "priority": "must",
+      "rule_id": "R04",
+      "zh": "保留自然光下的皮肤细纹、发丝和花瓣纹理，并统一细哑颗粒感。图形叠层平整，细网格只在局部暗区显现。",
+      "en": "Preserve skin detail, hair and petal fibers in photographic light with a consistent fine matte grain. Keep overlays flat and restrict the faint grid to one local shadow area."
+    },
+    {
+      "id": "S05",
+      "section": "style",
+      "priority": "must",
+      "rule_id": "R05",
+      "zh": "把深色复杂枝叶做成一个局部细节簇，另用一朵相对浅、外形清楚的花做跨缝次焦点。花材服从眼神和四级尺度。",
+      "en": "Concentrate dark branching foliage in one dense cluster. Use a lighter, clearly shaped flower as a secondary focus crossing a seam. Keep the gaze dominant across four visual scales."
+    },
+    {
+      "id": "S06",
+      "section": "style",
+      "priority": "must",
+      "rule_id": "R06",
+      "zh": "用宽松纸边和低对比页脚托住密集照片。视觉顺序是眼神、花卉、色块和细网格，档案短线保持最小尺度。",
+      "en": "Balance dense photography with open paper margins and a low-contrast footer. Lead with the gaze, then the flower, the accent blocks and the fine grid. Keep archival rules at the smallest scale."
+    },
+    {
+      "id": "C01",
+      "section": "character",
+      "priority": "must",
+      "rule_id": null,
+      "zh": "描绘 {{portrait}}，以 {{gaze_anchor}} 作为第一眼焦点。",
+      "en": "Depict {{portrait}}, making {{gaze_anchor}} the first visual anchor."
+    },
+    {
+      "id": "E01",
+      "section": "environment",
+      "priority": "must",
+      "rule_id": null,
+      "zh": "用 {{dark_botanical}} 承担较密暗插片，用 {{light_flower}} 承担跨缝浅色焦点。",
+      "en": "Use {{dark_botanical}} as the dense dark insert and {{light_flower}} as the pale focal point crossing a seam."
+    },
+    {
+      "id": "N01",
+      "section": "narrative",
+      "priority": "must",
+      "rule_id": null,
+      "zh": "按 {{crop_layout}} 重排矩形裁切、纸缝和越界边缘。",
+      "en": "Rearrange the rectangular crops, paper slit and escaping edges using {{crop_layout}}."
+    },
+    {
+      "id": "T01",
+      "section": "technical",
+      "priority": "must",
+      "rule_id": null,
+      "zh": "页脚可用低对比的抽象细线与短条纹。避免大标题、可读标识、真实条码、签名和水印。",
+      "en": "Use low-contrast abstract hairlines and short stripes in the footer. Exclude large titles, readable marks, functional barcodes, signatures and watermarks."
+    }
+  ]
+}

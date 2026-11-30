@@ -1,0 +1,357 @@
+{
+  "schema_version": "1.0",
+  "id": "SP-BOTANICAL-EDITORIAL-01",
+  "version": "1.0",
+  "name": "暖纸灰阶人像与花卉档案拼贴",
+  "status": "candidate",
+  "scope": "单张参考，验证同为人像和花卉的两种换题。",
+  "references": [
+    {
+      "id": "A",
+      "role": "style_reference",
+      "source": "本轮用户提供的植物人像拼贴图"
+    }
+  ],
+  "analysis": [
+    {
+      "module": "A1",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "全图",
+          "text": "灰阶摄影骨架、植物插片、橙黄印色和编辑标记合成档案式海报。"
+        }
+      ],
+      "adaptation": "保留摄影主体、植物局部与平面编辑层的分工。原图具体制作工艺无法确认。"
+    },
+    {
+      "module": "B1",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "纸底、左上、右侧与橙黄块",
+          "text": "暖奶油纸包围大面积炭灰，中暗橄榄色集中在叶片，橙黄块面积小但饱和。"
+        }
+      ],
+      "adaptation": "肤色保持灰阶，叶色压低，橙黄优先作为平面印色。花色可收窄或局部保留。"
+    },
+    {
+      "module": "B2",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "脸的两侧与右侧花瓣",
+          "text": "脸部右半更明亮，左半被深插片与暗部压住，花瓣仍保留局部通透。"
+        }
+      ],
+      "adaptation": "人脸保留摄影明暗，插片允许调值。纸缝、色块和网格维持平面层，不用统一实物投影。"
+    },
+    {
+      "module": "B3",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "上缘窄缝、中部切块与下缘",
+          "text": "头部特写纵贯纸面，顶部有窄竖缝，几处矩形错层，底部留独立页脚。"
+        }
+      ],
+      "adaptation": "以一张大照片为主体，局部裁切后仍连续。允许换缝的位置与方向，让它绕开人脸识别点。"
+    },
+    {
+      "module": "B4",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "全图",
+          "text": "人脸最大，枝叶与白花其次，橙黄矩形更小，底部短线最细。"
+        }
+      ],
+      "adaptation": "让四级尺度分明。加大花朵时，压低它的明暗反差或让出眼周。"
+    },
+    {
+      "module": "C1",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "眼周、发缘与左下网格",
+          "text": "清楚的皮肤、发丝和花瓣摄影纹理，与平面色块、细网格并存。"
+        }
+      ],
+      "adaptation": "分别描述照片、矩形遮罩与平面线条。皮肤颗粒不要由粗边描线代替。"
+    },
+    {
+      "module": "C2",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "头发外缘、右颊和上中竖缝",
+          "text": "竖缝与色块边缘很硬，发丝和枝叶在局部跨到纸面。"
+        }
+      ],
+      "adaptation": "保持两种边的差异。允许少量茎叶、花瓣或发丝越界，眼、鼻、唇仍需连读。"
+    },
+    {
+      "module": "C3",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "双眼、唇线、花芯与外围",
+          "text": "眼、唇、右花花芯细画，纸边、暗区与远叶逐步简化。"
+        }
+      ],
+      "adaptation": "先保眼神，再细画一次花卉焦点。其余叶群用少量可读形与层次即可。"
+    },
+    {
+      "module": "C4",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "肤面、纸底、叶片",
+          "text": "纸底微暖细哑，照片内有皮肤颗粒、叶脉和花瓣纤维。"
+        }
+      ],
+      "adaptation": "通过局部材质差异表现纸、皮肤和植物。原作是否印刷或扫描无法由图确认。"
+    },
+    {
+      "module": "D1",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "人像和两个植物区域",
+          "text": "正面人像、密细枝叶与一朵大白花分布于两侧，花遮住部分颊与边线。"
+        }
+      ],
+      "adaptation": "保留人和花卉，人物身份、年龄、角度、花种与季节可换。让花材参与遮挡与跨缝。"
+    },
+    {
+      "module": "E1",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "左上、右中和页脚",
+          "text": "左上茎叶密、右颊浅花突出，左下标尺和页脚较细，纸边宽松。"
+        }
+      ],
+      "adaptation": "高密度只设局部，页脚要轻。可移动密集簇，始终留出干净纸面与清楚的脸。"
+    },
+    {
+      "module": "E2",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "双眼、右花、橙黄块",
+          "text": "两眼之间的视线跨过拼贴切分，浅花和橙块形成次级停点。"
+        }
+      ],
+      "adaptation": "先读眼神与脸，再读花卉插片，最后发现版面标记。这是构图判断。"
+    },
+    {
+      "module": "E3",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "整体",
+          "text": "自然的曲边对垂直硬边，灰阶皮肤对橙黄印色，密枝对空白边。"
+        }
+      ],
+      "adaptation": "每张图都建立至少两组可见对比，避免几何覆盖毁掉主体识别。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "R01",
+      "modules": [
+        "A1",
+        "B3",
+        "D1"
+      ],
+      "rule": "用一张连续的灰阶特写承载人像，在暖奶油纸上局部裁切。至少一眼清晰，面部关键结构仍能连读。",
+      "check": "缩图仍能读出同一张脸。",
+      "category": "style",
+      "variability": "core",
+      "priority": "must",
+      "requires": [],
+      "evidence": [
+        {
+          "ref_id": "A",
+          "region": "全图"
+        },
+        {
+          "ref_id": "A",
+          "region": "上缘窄缝、中部切块与下缘"
+        },
+        {
+          "ref_id": "A",
+          "region": "人像和两个植物区域"
+        }
+      ],
+      "allowed_variation": "可替换人像的身份和角度、花卉种类、插片与接缝的位置，保留本条视觉关系。"
+    },
+    {
+      "id": "R02",
+      "modules": [
+        "B1",
+        "B2"
+      ],
+      "rule": "以炭灰为主色、低饱和橄榄绿为植物辅色，用少量不等大的橙黄平面矩形点亮接缝与边缘。亮色远离眼部。",
+      "check": "彩色小块醒目，灰阶主体占主导。",
+      "category": "style",
+      "variability": "core",
+      "priority": "must",
+      "requires": [],
+      "evidence": [
+        {
+          "ref_id": "A",
+          "region": "纸底、左上、右侧与橙黄块"
+        },
+        {
+          "ref_id": "A",
+          "region": "脸的两侧与右侧花瓣"
+        }
+      ],
+      "allowed_variation": "可替换人像的身份和角度、花卉种类、插片与接缝的位置，保留本条视觉关系。"
+    },
+    {
+      "id": "R03",
+      "modules": [
+        "B3",
+        "C2",
+        "E3"
+      ],
+      "rule": "用错位的硬边矩形和纸色细缝切开少数区域。让一两处发丝、叶片或花瓣越界，再留出明显的纸面空隙。",
+      "check": "至少一处软有机边与硬裁切边直接对照。",
+      "category": "style",
+      "variability": "core",
+      "priority": "must",
+      "requires": [],
+      "evidence": [
+        {
+          "ref_id": "A",
+          "region": "上缘窄缝、中部切块与下缘"
+        },
+        {
+          "ref_id": "A",
+          "region": "头发外缘、右颊和上中竖缝"
+        },
+        {
+          "ref_id": "A",
+          "region": "整体"
+        }
+      ],
+      "allowed_variation": "可替换人像的身份和角度、花卉种类、插片与接缝的位置，保留本条视觉关系。"
+    },
+    {
+      "id": "R04",
+      "modules": [
+        "C1",
+        "C4",
+        "B2"
+      ],
+      "rule": "保留自然光下的皮肤细纹、发丝和花瓣纹理，并统一细哑颗粒感。图形叠层平整，细网格只在局部暗区显现。",
+      "check": "放大时能区分照片质感与平面印色。",
+      "category": "style",
+      "variability": "core",
+      "priority": "must",
+      "requires": [],
+      "evidence": [
+        {
+          "ref_id": "A",
+          "region": "眼周、发缘与左下网格"
+        },
+        {
+          "ref_id": "A",
+          "region": "肤面、纸底、叶片"
+        },
+        {
+          "ref_id": "A",
+          "region": "脸的两侧与右侧花瓣"
+        }
+      ],
+      "allowed_variation": "可替换人像的身份和角度、花卉种类、插片与接缝的位置，保留本条视觉关系。"
+    },
+    {
+      "id": "R05",
+      "modules": [
+        "D1",
+        "B4",
+        "E1"
+      ],
+      "rule": "把深色复杂枝叶做成一个局部细节簇，另用一朵相对浅、外形清楚的花做跨缝次焦点。花材服从眼神和四级尺度。",
+      "check": "枝叶簇与浅花可辨，且不遮住主眼。",
+      "category": "style",
+      "variability": "core",
+      "priority": "must",
+      "requires": [],
+      "evidence": [
+        {
+          "ref_id": "A",
+          "region": "人像和两个植物区域"
+        },
+        {
+          "ref_id": "A",
+          "region": "全图"
+        },
+        {
+          "ref_id": "A",
+          "region": "左上、右中和页脚"
+        }
+      ],
+      "allowed_variation": "可替换人像的身份和角度、花卉种类、插片与接缝的位置，保留本条视觉关系。"
+    },
+    {
+      "id": "R06",
+      "modules": [
+        "E1",
+        "E2",
+        "C3"
+      ],
+      "rule": "用宽松纸边和低对比页脚托住密集照片。视觉顺序是眼神、花卉、色块和细网格，档案短线保持最小尺度。",
+      "check": "页脚不抢脸，局部细节有疏密。",
+      "category": "style",
+      "variability": "core",
+      "priority": "must",
+      "requires": [],
+      "evidence": [
+        {
+          "ref_id": "A",
+          "region": "左上、右中和页脚"
+        },
+        {
+          "ref_id": "A",
+          "region": "双眼、右花、橙黄块"
+        },
+        {
+          "ref_id": "A",
+          "region": "双眼、唇线、花芯与外围"
+        }
+      ],
+      "allowed_variation": "可替换人像的身份和角度、花卉种类、插片与接缝的位置，保留本条视觉关系。"
+    }
+  ]
+}
