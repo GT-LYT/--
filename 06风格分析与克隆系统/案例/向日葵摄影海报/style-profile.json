@@ -1,0 +1,390 @@
+{
+  "schema_version": "1.0",
+  "id": "SP-SUNLIGHT-EDITORIAL-01",
+  "version": "1.0",
+  "name": "奶油纸巨型衬线摄影海报",
+  "status": "candidate",
+  "scope": "作品级单图提取。同题和秋花迁移各验证一张。",
+  "references": [
+    {
+      "id": "A",
+      "role": "style_reference",
+      "source": "本轮聊天中提供的 GATHER 向日葵摄影海报"
+    }
+  ],
+  "analysis": [
+    {
+      "module": "A1",
+      "name": "风格本体",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "全图",
+          "text": "全彩摄影、巨型衬线字、打字机式小字和奶油纸面共同组成复古编辑海报。"
+        }
+      ],
+      "adaptation": "迁移摄影和印刷的层次关系。真实印刷工艺与字体型号无法由图确认。"
+    },
+    {
+      "module": "B1",
+      "name": "色彩",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "纸面、标题、花束与树线",
+          "text": "奶油白衬底，深橄榄绿承载所有文字和远景暗部，金黄集中在花瓣和侧光。"
+        }
+      ],
+      "adaptation": "保留暖浅底、深墨字和局部高彩度主体的分工。"
+    },
+    {
+      "module": "B2",
+      "name": "光线",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "画面右侧、花瓣及衣袖",
+          "text": "右侧边缘亮，花瓣透亮，枝叶成深暗层，远景柔化。"
+        }
+      ],
+      "adaptation": "侧逆光做窄亮边，主体内部留深浅层。若换到室内可用单侧窗光承担同一关系。"
+    },
+    {
+      "module": "B3",
+      "name": "空间构图",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "上部纸面、中部标题与下方人像",
+          "text": "大片上部留白中有两组错位小字和右上小样。大标题横贯中段，前景伸入标题。"
+        }
+      ],
+      "adaptation": "保留上下分区和前后叠层。标题上部及两端保持可读。"
+    },
+    {
+      "module": "B4",
+      "name": "尺度关系",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "主图、标题、边角小样、正文",
+          "text": "超大花束与横跨近全宽的标题共占主舞台。小样和短句显著更小。"
+        }
+      ],
+      "adaptation": "先给主图和大标题充分空间，再缩小补充信息。"
+    },
+    {
+      "module": "C1",
+      "name": "绘画语言",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "花瓣、树线与大字",
+          "text": "摄影细节保留在前景。标题粗细笔画对比强，接缝由细密点阵组织。"
+        }
+      ],
+      "adaptation": "保持有机照片与精确字形的对比，把点阵集中在过渡带。"
+    },
+    {
+      "module": "C2",
+      "name": "边缘控制",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "花瓣前缘与纸面交界",
+          "text": "花瓣遮住部分字时边缘锐，远处树线用渐疏微点消隐。"
+        }
+      ],
+      "adaptation": "明确两种边缘。焦点保锐，背景消融，避免整幅照片沿同一条硬线截断。"
+    },
+    {
+      "module": "C3",
+      "name": "完成度",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "花盘、双手、背景与缩略图",
+          "text": "花心、衣褶和握茎手势较细，远景简化；小样只保留场景识别所需细节。"
+        }
+      ],
+      "adaptation": "把细节留给前景主体和接触动作。压低环境细节，使标题字腔清楚。"
+    },
+    {
+      "module": "C4",
+      "name": "材质纹理",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "奶油纸、字面和照片",
+          "text": "纸上细纤维，标题有破墨状浅点，照片与接缝的颗粒强度有别。"
+        }
+      ],
+      "adaptation": "分别调纸纹、墨面和缝边颗粒。凭图可判断质感，实际纸张与工艺待确认。"
+    },
+    {
+      "module": "D1",
+      "name": "主体设计",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "前景人像及右上小样",
+          "text": "一人用双手抱着足以遮住脸的花束。小样重复同一场景，取景更宽。"
+        }
+      ],
+      "adaptation": "延续大物件遮挡、小动作可读的关系。更换人物或物件时，小样也同步更换。"
+    },
+    {
+      "module": "E1",
+      "name": "信息密度",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "上区、标题、照片底部",
+          "text": "上轻下密，中段大字是一整块干净结构。小字组之间距离大。"
+        }
+      ],
+      "adaptation": "把变化多的细节收在照片。上部仍要留空，缩略图和文案勿堆成一排。"
+    },
+    {
+      "module": "E2",
+      "name": "视觉锚点",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "大字、亮花盘与双手",
+          "text": "标题提供识别，花束用遮挡和亮色与大字形成共同焦点，手势补足叙事。"
+        }
+      ],
+      "adaptation": "保留标题可读和主物件的先后关系。上角小样只补充场景。"
+    },
+    {
+      "module": "E3",
+      "name": "视觉张力",
+      "state": "active",
+      "observations": [
+        {
+          "kind": "observation",
+          "ref_id": "A",
+          "region": "全图",
+          "text": "有机花束与刚性字形、浅纸空面与照片密纹、日光亮边与深绿暗部并置。"
+        }
+      ],
+      "adaptation": "用这些具体反差保持张力，景物变动时仍可读出主次。"
+    }
+  ],
+  "rules": [
+    {
+      "id": "R01",
+      "modules": [
+        "A1",
+        "B1",
+        "C4"
+      ],
+      "category": "style",
+      "variability": "core",
+      "priority": "must",
+      "rule": "用暖奶油哑纸作底，深橄榄墨作为字色，金暖高光或相近暖色集中在照片主体。字面允许少量破墨颗粒，纸底平静。",
+      "check": "缩图先分出暖浅纸、深字与照片内的亮点。",
+      "requires": [],
+      "evidence": [
+        {
+          "ref_id": "A",
+          "region": "全图"
+        },
+        {
+          "ref_id": "A",
+          "region": "纸面、标题、花束与树线"
+        },
+        {
+          "ref_id": "A",
+          "region": "奶油纸、字面和照片"
+        }
+      ],
+      "allowed_variation": "根据题材替换主体、前景遮挡物、对比色承担对象、远景和文案，并复核可读性。"
+    },
+    {
+      "id": "R02",
+      "modules": [
+        "B3",
+        "B4",
+        "E1"
+      ],
+      "category": "style",
+      "variability": "core",
+      "priority": "must",
+      "rule": "将大片低密度纸面留在上部，下部用出血摄影承重。大标题形成中段横向骨架，主体与标题都明显大于说明文字。",
+      "check": "缩图中上部开阔、下部集中、中段字形清楚。",
+      "requires": [],
+      "evidence": [
+        {
+          "ref_id": "A",
+          "region": "上部纸面、中部标题与下方人像"
+        },
+        {
+          "ref_id": "A",
+          "region": "主图、标题、边角小样、正文"
+        },
+        {
+          "ref_id": "A",
+          "region": "上区、标题、照片底部"
+        }
+      ],
+      "allowed_variation": "根据题材替换主体、前景遮挡物、对比色承担对象、远景和文案，并复核可读性。"
+    },
+    {
+      "id": "R03",
+      "modules": [
+        "B3",
+        "C1",
+        "C2",
+        "E2"
+      ],
+      "category": "style",
+      "variability": "core",
+      "priority": "must",
+      "rule": "用高反差衬线大标题形成一行大字。让清晰前景仅遮住字的下部或局部，保留能辨认原文的轮廓，两端避免被裁断。",
+      "check": "在缩图及原尺寸上都能读出完整原文。",
+      "requires": [],
+      "evidence": [
+        {
+          "ref_id": "A",
+          "region": "上部纸面、中部标题与下方人像"
+        },
+        {
+          "ref_id": "A",
+          "region": "花瓣、树线与大字"
+        },
+        {
+          "ref_id": "A",
+          "region": "花瓣前缘与纸面交界"
+        },
+        {
+          "ref_id": "A",
+          "region": "大字、亮花盘与双手"
+        }
+      ],
+      "allowed_variation": "根据题材替换主体、前景遮挡物、对比色承担对象、远景和文案，并复核可读性。"
+    },
+    {
+      "id": "R04",
+      "modules": [
+        "B2",
+        "C3",
+        "D1",
+        "E3"
+      ],
+      "category": "style",
+      "variability": "core",
+      "priority": "must",
+      "rule": "用暖侧逆光勾亮前景边缘，保留主体表面的摄影细节和可辨动作，后景变柔，暗部层次清楚。",
+      "check": "动作或接触关系清晰，背景未和前景等量锐化。",
+      "requires": [],
+      "evidence": [
+        {
+          "ref_id": "A",
+          "region": "画面右侧、花瓣及衣袖"
+        },
+        {
+          "ref_id": "A",
+          "region": "花盘、双手、背景与缩略图"
+        },
+        {
+          "ref_id": "A",
+          "region": "前景人像及右上小样"
+        },
+        {
+          "ref_id": "A",
+          "region": "全图"
+        }
+      ],
+      "allowed_variation": "根据题材替换主体、前景遮挡物、对比色承担对象、远景和文案，并复核可读性。"
+    },
+    {
+      "id": "R05",
+      "modules": [
+        "B2",
+        "C2",
+        "C4"
+      ],
+      "category": "style",
+      "variability": "core",
+      "priority": "must",
+      "rule": "只在远景接近浅纸的过渡处做从密到疏的细点，让背景消隐。保留遮字前景的清晰剪影，区分照片颗粒、纸纤维与墨面破点。",
+      "check": "连接处没有硬切或整幅模糊，前景边缘仍清楚。",
+      "requires": [],
+      "evidence": [
+        {
+          "ref_id": "A",
+          "region": "画面右侧、花瓣及衣袖"
+        },
+        {
+          "ref_id": "A",
+          "region": "花瓣前缘与纸面交界"
+        },
+        {
+          "ref_id": "A",
+          "region": "奶油纸、字面和照片"
+        }
+      ],
+      "allowed_variation": "根据题材替换主体、前景遮挡物、对比色承担对象、远景和文案，并复核可读性。"
+    },
+    {
+      "id": "R06",
+      "modules": [
+        "B4",
+        "D1",
+        "E1",
+        "E2"
+      ],
+      "category": "style",
+      "variability": "core",
+      "priority": "must",
+      "rule": "将小字用同色等宽字分成两簇，错开位置。右上放一张细框小样图，用同一场景的较宽取景，标签保持小尺度。",
+      "check": "两张取景的主体、服装或关键材质和光线一致；小样不抢标题。",
+      "requires": [],
+      "evidence": [
+        {
+          "ref_id": "A",
+          "region": "主图、标题、边角小样、正文"
+        },
+        {
+          "ref_id": "A",
+          "region": "前景人像及右上小样"
+        },
+        {
+          "ref_id": "A",
+          "region": "上区、标题、照片底部"
+        },
+        {
+          "ref_id": "A",
+          "region": "大字、亮花盘与双手"
+        }
+      ],
+      "allowed_variation": "根据题材替换主体、前景遮挡物、对比色承担对象、远景和文案，并复核可读性。"
+    }
+  ]
+}

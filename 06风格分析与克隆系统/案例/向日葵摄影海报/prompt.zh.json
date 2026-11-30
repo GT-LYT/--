@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "package_kind": "template",
+    "task_id": "T-SUNLIGHT-EDITORIAL-01",
+    "mode": "apply",
+    "style_ref": {
+      "id": "SP-SUNLIGHT-EDITORIAL-01",
+      "version": "1.0"
+    },
+    "required_rule_ids": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06"
+    ],
+    "variables": [
+      "subject",
+      "gesture",
+      "environment",
+      "foreground_overlap",
+      "title",
+      "caption_left",
+      "caption_right",
+      "thumbnail_label"
+    ],
+    "language": "zh"
+  },
+  "style": [
+    {
+      "id": "S01",
+      "priority": "must",
+      "rule_id": "R01",
+      "text": "用暖奶油哑纸作底，深橄榄墨作为字色，金暖高光或相近暖色集中在照片主体。字面允许少量破墨颗粒，纸底平静。"
+    },
+    {
+      "id": "S02",
+      "priority": "must",
+      "rule_id": "R02",
+      "text": "将大片低密度纸面留在上部，下部用出血摄影承重。大标题形成中段横向骨架，主体与标题都明显大于说明文字。"
+    },
+    {
+      "id": "S03",
+      "priority": "must",
+      "rule_id": "R03",
+      "text": "用高反差衬线大标题形成一行大字。让清晰前景仅遮住字的下部或局部，保留能辨认原文的轮廓，两端避免被裁断。"
+    },
+    {
+      "id": "S04",
+      "priority": "must",
+      "rule_id": "R04",
+      "text": "用暖侧逆光勾亮前景边缘，保留主体表面的摄影细节和可辨动作，后景变柔，暗部层次清楚。"
+    },
+    {
+      "id": "S05",
+      "priority": "must",
+      "rule_id": "R05",
+      "text": "只在远景接近浅纸的过渡处做从密到疏的细点，让背景消隐。保留遮字前景的清晰剪影，区分照片颗粒、纸纤维与墨面破点。"
+    },
+    {
+      "id": "S06",
+      "priority": "must",
+      "rule_id": "R06",
+      "text": "将小字用同色等宽字分成两簇，错开位置。右上放一张细框小样图，用同一场景的较宽取景，标签保持小尺度。"
+    }
+  ],
+  "character": [
+    {
+      "id": "C01",
+      "priority": "must",
+      "rule_id": null,
+      "text": "描绘 {{subject}}，清楚交代 {{gesture}}。"
+    }
+  ],
+  "environment": [
+    {
+      "id": "E01",
+      "priority": "must",
+      "rule_id": null,
+      "text": "将 {{environment}} 作为下部的柔化远景。"
+    }
+  ],
+  "narrative": [
+    {
+      "id": "N01",
+      "priority": "must",
+      "rule_id": null,
+      "text": "让 {{foreground_overlap}} 局部越过大标题，检查字腔和两端的辨认。"
+    }
+  ],
+  "mood": [],
+  "technical": {
+    "delivery": {
+      "aspect_ratio": "3:4",
+      "quantity": 1,
+      "format": "PNG",
+      "text_mode": "exact",
+      "exact_text": [
+        "{{title}}",
+        "{{caption_left}}",
+        "{{caption_right}}",
+        "{{thumbnail_label}}"
+      ]
+    },
+    "instructions": [
+      {
+        "id": "T01",
+        "priority": "must",
+        "rule_id": null,
+        "text": "中段标题为 {{title}}，左上短句为 {{caption_left}}，中右短句为 {{caption_right}}，右上小样下标 {{thumbnail_label}}。逐字核对标点，画内只出现任务给定的四条文案。"
+      }
+    ]
+  }
+}

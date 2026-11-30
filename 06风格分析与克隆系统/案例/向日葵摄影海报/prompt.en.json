@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "schema_version": "1.0",
+    "package_kind": "template",
+    "task_id": "T-SUNLIGHT-EDITORIAL-01",
+    "mode": "apply",
+    "style_ref": {
+      "id": "SP-SUNLIGHT-EDITORIAL-01",
+      "version": "1.0"
+    },
+    "required_rule_ids": [
+      "R01",
+      "R02",
+      "R03",
+      "R04",
+      "R05",
+      "R06"
+    ],
+    "variables": [
+      "subject",
+      "gesture",
+      "environment",
+      "foreground_overlap",
+      "title",
+      "caption_left",
+      "caption_right",
+      "thumbnail_label"
+    ],
+    "language": "en"
+  },
+  "style": [
+    {
+      "id": "S01",
+      "priority": "must",
+      "rule_id": "R01",
+      "text": "Use warm matte ivory stock and deep olive ink for type. Concentrate golden or similarly warm highlights on the photographed subject. Allow subtle broken ink grain and keep the stock quiet."
+    },
+    {
+      "id": "S02",
+      "priority": "must",
+      "rule_id": "R02",
+      "text": "Reserve a broad low-density paper field above and anchor the lower area with full-bleed photography. Use a giant middle headline and keep both it and the subject much larger than the supporting text."
+    },
+    {
+      "id": "S03",
+      "priority": "must",
+      "rule_id": "R03",
+      "text": "Set one oversized high-contrast serif headline. Let a crisp foreground obscure only the lower or selected parts of the type, leaving the silhouettes needed to read the exact wording and keeping both ends intact."
+    },
+    {
+      "id": "S04",
+      "priority": "must",
+      "rule_id": "R04",
+      "text": "Use warm side-back light to rim the foreground. Preserve photographic surface detail and a legible gesture, with a softer background and layered shadows."
+    },
+    {
+      "id": "S05",
+      "priority": "must",
+      "rule_id": "R05",
+      "text": "Use fine stipple from dense to sparse at the distant-photo-to-paper seam. Keep the headline-overlapping foreground crisp, and distinguish photo grain, paper fibers and broken ink."
+    },
+    {
+      "id": "S06",
+      "priority": "must",
+      "rule_id": "R06",
+      "text": "Set two offset clusters of small monospaced text in the same ink. Use a fine-framed upper-right thumbnail with a wider framing of the same scene and a small label."
+    }
+  ],
+  "character": [
+    {
+      "id": "C01",
+      "priority": "must",
+      "rule_id": null,
+      "text": "Depict {{subject}} with a clearly readable {{gesture}}."
+    }
+  ],
+  "environment": [
+    {
+      "id": "E01",
+      "priority": "must",
+      "rule_id": null,
+      "text": "Use {{environment}} as the softened lower background."
+    }
+  ],
+  "narrative": [
+    {
+      "id": "N01",
+      "priority": "must",
+      "rule_id": null,
+      "text": "Let {{foreground_overlap}} overlap selected parts of the headline, preserving its counters and both ends."
+    }
+  ],
+  "mood": [],
+  "technical": {
+    "delivery": {
+      "aspect_ratio": "3:4",
+      "quantity": 1,
+      "format": "PNG",
+      "text_mode": "exact",
+      "exact_text": [
+        "{{title}}",
+        "{{caption_left}}",
+        "{{caption_right}}",
+        "{{thumbnail_label}}"
+      ]
+    },
+    "instructions": [
+      {
+        "id": "T01",
+        "priority": "must",
+        "rule_id": null,
+        "text": "Set {{title}} as the main headline, {{caption_left}} as the upper-left caption, {{caption_right}} as the caption left of the inset, and {{thumbnail_label}} below the thumbnail. Verify punctuation and use only the four supplied strings."
+      }
+    ]
+  }
+}
