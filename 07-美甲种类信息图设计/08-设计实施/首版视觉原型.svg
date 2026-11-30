@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1170"
+  viewBox="0 0 1200 1170" role="img" aria-labelledby="title description">
+<title id="title">美甲种类图鉴</title>
+<desc id="description">从甲形、配色画法、表面效果三个维度比较13种选项。底部示例为杏仁形加法式加亮面。</desc>
+<defs>
+  <linearGradient id="ombre" x1="0" y1="1" x2="0" y2="0" gradientUnits="objectBoundingBox">
+    <stop stop-color="#F9DFDC"/><stop offset="1" stop-color="#923C71"/>
+  </linearGradient>
+  <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+    <stop stop-color="#463850"/><stop offset=".23" stop-color="#C67A99"/>
+    <stop offset=".39" stop-color="#FFF7F2"/><stop offset=".48" stop-color="#BA72A0"/>
+    <stop offset=".63" stop-color="#4F345C"/><stop offset=".83" stop-color="#E9BACD"/>
+    <stop offset="1" stop-color="#54324F"/>
+  </linearGradient>
+  <clipPath id="nail-edge">
+    <path d="M0 96 Q2 48 16 23 Q25 -2 35 -2 Q45 -2 54 23 Q68 48 70 96 Q70 110 35 110 Q0 110 0 96Z"/>
+  </clipPath>
+</defs>
+<rect width="1200" height="1170" fill="#FCF6F2"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#35263F">
+<text x="48" y="60" font-size="17" font-weight="700" fill="#833E63" text-anchor="start">款式分类  /  美甲选款</text>
+<text x="48" y="129" font-size="58" font-weight="700" fill="#35263F" text-anchor="start">美甲种类图鉴</text>
+<text x="48" y="172" font-size="22" font-weight="400" fill="#614E63" text-anchor="start">先看甲形，再选配色和表面效果。不同组的选项可以组合。</text>
+<path d="M48 202H1152" fill="none" stroke="#DEBFCB"/>
+<text x="48" y="234" font-size="16" font-weight="700" fill="#833E63" text-anchor="start">01</text>
+<text x="87" y="234" font-size="25" font-weight="700" fill="#35263F" text-anchor="start">甲形</text>
+<text x="260" y="234" font-size="17" font-weight="400" fill="#614E63" text-anchor="start">比较甲尖和侧边的轮廓。甲尖朝上。</text>
+<rect x="48" y="253" width="150" height="225" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(93 280) scale(0.86)" d="M0 96 L0 46 Q0 15 9 8 Q22 -2 35 -2 Q48 -2 61 8 Q70 15 70 46 L70 96 Q70 110 35 110 Q0 110 0 96Z" fill="#EBC3CE" stroke="#643752" stroke-width="2"/>
+<text x="123" y="408" font-size="22" font-weight="700" fill="#35263F" text-anchor="middle">圆形</text>
+<text x="123" y="431" font-size="12" font-weight="400" fill="#6D5267" text-anchor="middle">Round</text>
+<text x="123" y="455" font-size="13" font-weight="400" fill="#614E63" text-anchor="middle">短圆弧甲尖</text>
+<rect x="207" y="253" width="150" height="225" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(252 280) scale(0.86)" d="M0 96 L2 46 C4 19 16 -2 35 -2 C54 -2 66 19 68 46 L70 96 Q70 110 35 110 Q0 110 0 96Z" fill="#EBC3CE" stroke="#643752" stroke-width="2"/>
+<text x="282" y="408" font-size="22" font-weight="700" fill="#35263F" text-anchor="middle">椭圆形</text>
+<text x="282" y="431" font-size="12" font-weight="400" fill="#6D5267" text-anchor="middle">Oval</text>
+<text x="282" y="455" font-size="13" font-weight="400" fill="#614E63" text-anchor="middle">弧线更修长</text>
+<rect x="366" y="253" width="150" height="225" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(411 280) scale(0.86)" d="M0 96 L0 2 Q0 -2 4 -2 H66 Q70 -2 70 2 V96 Q70 110 35 110 Q0 110 0 96Z" fill="#EBC3CE" stroke="#643752" stroke-width="2"/>
+<text x="441" y="408" font-size="22" font-weight="700" fill="#35263F" text-anchor="middle">方形</text>
+<text x="441" y="431" font-size="12" font-weight="400" fill="#6D5267" text-anchor="middle">Square</text>
+<text x="441" y="455" font-size="13" font-weight="400" fill="#614E63" text-anchor="middle">平直且角明显</text>
+<rect x="525" y="253" width="150" height="225" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(570 280) scale(0.86)" d="M0 96 L0 21 Q0 -2 19 -2 H51 Q70 -2 70 21 V96 Q70 110 35 110 Q0 110 0 96Z" fill="#EBC3CE" stroke="#643752" stroke-width="2"/>
+<text x="600" y="408" font-size="22" font-weight="700" fill="#35263F" text-anchor="middle">方圆形</text>
+<text x="600" y="431" font-size="12" font-weight="400" fill="#6D5267" text-anchor="middle">Squoval</text>
+<text x="600" y="455" font-size="13" font-weight="400" fill="#614E63" text-anchor="middle">平顶保留圆角</text>
+<rect x="684" y="253" width="150" height="225" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(729 280) scale(0.86)" d="M0 96 Q2 48 16 23 Q25 -2 35 -2 Q45 -2 54 23 Q68 48 70 96 Q70 110 35 110 Q0 110 0 96Z" fill="#EBC3CE" stroke="#643752" stroke-width="2"/>
+<text x="759" y="408" font-size="22" font-weight="700" fill="#35263F" text-anchor="middle">杏仁形</text>
+<text x="759" y="431" font-size="12" font-weight="400" fill="#6D5267" text-anchor="middle">Almond</text>
+<text x="759" y="455" font-size="13" font-weight="400" fill="#614E63" text-anchor="middle">收边至圆钝尖端</text>
+<rect x="843" y="253" width="150" height="225" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(888 280) scale(0.86)" d="M0 96 L12 4 Q13 -2 20 -2 H50 Q57 -2 58 4 L70 96 Q70 110 35 110 Q0 110 0 96Z" fill="#EBC3CE" stroke="#643752" stroke-width="2"/>
+<text x="918" y="408" font-size="22" font-weight="700" fill="#35263F" text-anchor="middle">芭蕾形</text>
+<text x="918" y="431" font-size="12" font-weight="400" fill="#6D5267" text-anchor="middle">Ballerina / Coffin</text>
+<text x="918" y="455" font-size="13" font-weight="400" fill="#614E63" text-anchor="middle">收边加截平甲尖</text>
+<rect x="1002" y="253" width="150" height="225" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(1047 280) scale(0.86)" d="M0 96 Q5 54 35 -2 Q65 54 70 96 Q70 110 35 110 Q0 110 0 96Z" fill="#EBC3CE" stroke="#643752" stroke-width="2"/>
+<text x="1077" y="408" font-size="22" font-weight="700" fill="#35263F" text-anchor="middle">尖形</text>
+<text x="1077" y="431" font-size="12" font-weight="400" fill="#6D5267" text-anchor="middle">Stiletto</text>
+<text x="1077" y="455" font-size="13" font-weight="400" fill="#614E63" text-anchor="middle">侧边收成尖点</text>
+<path d="M48 505H1152" fill="none" stroke="#DEBFCB"/>
+<text x="48" y="537" font-size="16" font-weight="700" fill="#833E63" text-anchor="start">02</text>
+<text x="87" y="537" font-size="25" font-weight="700" fill="#35263F" text-anchor="start">配色画法</text>
+<text x="260" y="537" font-size="17" font-weight="400" fill="#614E63" text-anchor="start">固定甲形，对照色彩分布。</text>
+<rect x="48" y="557" width="356" height="154" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(76 574) scale(1)" d="M0 96 Q2 48 16 23 Q25 -2 35 -2 Q45 -2 54 23 Q68 48 70 96 Q70 110 35 110 Q0 110 0 96Z" fill="#B35681" stroke="#643752" stroke-width="2"/>
+<text x="166" y="609" font-size="25" font-weight="700" fill="#35263F" text-anchor="start">纯色</text>
+<text x="166" y="633" font-size="14" font-weight="400" fill="#73435E" text-anchor="start">Solid</text>
+<text x="166" y="665" font-size="17" font-weight="400" fill="#614E63" text-anchor="start">单一色面</text>
+<rect x="422" y="557" width="356" height="154" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(450 574) scale(1)" d="M0 96 Q2 48 16 23 Q25 -2 35 -2 Q45 -2 54 23 Q68 48 70 96 Q70 110 35 110 Q0 110 0 96Z" fill="#ECBCCA" stroke="#643752" stroke-width="2"/>
+<path transform="translate(450 574)" d="M-4 0 H74 V37 Q35 61 -4 37Z" fill="#FFF4E9" clip-path="url(#nail-edge)"/>
+<path transform="translate(450 574) scale(1)" d="M0 96 Q2 48 16 23 Q25 -2 35 -2 Q45 -2 54 23 Q68 48 70 96 Q70 110 35 110 Q0 110 0 96Z" fill="none" stroke="#643752" stroke-width="2"/>
+<text x="540" y="609" font-size="25" font-weight="700" fill="#35263F" text-anchor="start">法式</text>
+<text x="540" y="633" font-size="14" font-weight="400" fill="#73435E" text-anchor="start">French tip</text>
+<text x="540" y="665" font-size="17" font-weight="400" fill="#614E63" text-anchor="start">甲尖另作色带</text>
+<rect x="796" y="557" width="356" height="154" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(824 574) scale(1)" d="M0 96 Q2 48 16 23 Q25 -2 35 -2 Q45 -2 54 23 Q68 48 70 96 Q70 110 35 110 Q0 110 0 96Z" fill="url(#ombre)" stroke="#643752" stroke-width="2"/>
+<text x="914" y="609" font-size="25" font-weight="700" fill="#35263F" text-anchor="start">渐变</text>
+<text x="914" y="633" font-size="14" font-weight="400" fill="#73435E" text-anchor="start">Ombré</text>
+<text x="914" y="665" font-size="17" font-weight="400" fill="#614E63" text-anchor="start">色彩连续过渡</text>
+<path d="M48 754H1152" fill="none" stroke="#DEBFCB"/>
+<text x="48" y="786" font-size="16" font-weight="700" fill="#833E63" text-anchor="start">03</text>
+<text x="87" y="786" font-size="25" font-weight="700" fill="#35263F" text-anchor="start">表面效果</text>
+<text x="260" y="786" font-size="17" font-weight="400" fill="#614E63" text-anchor="start">固定甲形，对照表面反光。</text>
+<rect x="48" y="806" width="356" height="154" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(76 823) scale(1)" d="M0 96 Q2 48 16 23 Q25 -2 35 -2 Q45 -2 54 23 Q68 48 70 96 Q70 110 35 110 Q0 110 0 96Z" fill="#B35681" stroke="#643752" stroke-width="2"/>
+<path transform="translate(76 823)" d="M26 25 Q17 43 14 65" fill="none" stroke="#FFF5FA" stroke-width="5" stroke-linecap="round" opacity=".88"/>
+<text x="166" y="858" font-size="25" font-weight="700" fill="#35263F" text-anchor="start">亮面</text>
+<text x="166" y="882" font-size="14" font-weight="400" fill="#73435E" text-anchor="start">Glossy</text>
+<text x="166" y="914" font-size="17" font-weight="400" fill="#614E63" text-anchor="start">可见狭长高光</text>
+<rect x="422" y="806" width="356" height="154" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(450 823) scale(1)" d="M0 96 Q2 48 16 23 Q25 -2 35 -2 Q45 -2 54 23 Q68 48 70 96 Q70 110 35 110 Q0 110 0 96Z" fill="#B35681" stroke="#643752" stroke-width="2"/>
+<text x="540" y="858" font-size="25" font-weight="700" fill="#35263F" text-anchor="start">哑光</text>
+<text x="540" y="882" font-size="14" font-weight="400" fill="#73435E" text-anchor="start">Matte</text>
+<text x="540" y="914" font-size="17" font-weight="400" fill="#614E63" text-anchor="start">反光柔弱均匀</text>
+<rect x="796" y="806" width="356" height="154" rx="16" fill="#FFFCF9" stroke="#EBD9DC"/>
+<path transform="translate(824 823) scale(1)" d="M0 96 Q2 48 16 23 Q25 -2 35 -2 Q45 -2 54 23 Q68 48 70 96 Q70 110 35 110 Q0 110 0 96Z" fill="url(#chrome)" stroke="#643752" stroke-width="2"/>
+<text x="914" y="858" font-size="25" font-weight="700" fill="#35263F" text-anchor="start">镜面</text>
+<text x="914" y="882" font-size="14" font-weight="400" fill="#73435E" text-anchor="start">Chrome</text>
+<text x="914" y="914" font-size="17" font-weight="400" fill="#614E63" text-anchor="start">清晰的金属反射带</text>
+<rect x="48" y="1010" width="1104" height="79" rx="16" fill="#442E47"/>
+<text x="74" y="1059" font-size="17" font-weight="700" fill="#F5CADA" text-anchor="start">组合示例</text>
+<text x="202" y="1059" font-size="26" font-weight="700" fill="#FFF8F4" text-anchor="start">杏仁形  ＋  法式  ＋  亮面</text>
+<text x="48" y="1133" font-size="16" font-weight="400" fill="#614E63" text-anchor="start">轮廓、配色和反光均为示意。术语及来源见项目说明。</text>
+</g>
+</svg>

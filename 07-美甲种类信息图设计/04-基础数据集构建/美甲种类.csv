@@ -1,0 +1,14 @@
+id,dimension,label_zh,label_en,visual_feature,source_id,display_order
+SH01,shape,圆形,Round,短圆弧甲尖,S01,1
+SH02,shape,椭圆形,Oval,弧线更修长,S02,2
+SH03,shape,方形,Square,平直且角明显,S01,3
+SH04,shape,方圆形,Squoval,平顶保留圆角,S01,4
+SH05,shape,杏仁形,Almond,收边至圆钝尖端,S02,5
+SH06,shape,芭蕾形,Ballerina / Coffin,收边加截平甲尖,S02,6
+SH07,shape,尖形,Stiletto,侧边收成尖点,S02,7
+CL01,color_layout,纯色,Solid,单一色面,S05,1
+CL02,color_layout,法式,French tip,甲尖另作色带,S03,2
+CL03,color_layout,渐变,Ombré,色彩连续过渡,S04,3
+FN01,finish,亮面,Glossy,可见狭长高光,S05,1
+FN02,finish,哑光,Matte,反光柔弱均匀,S05,2
+FN03,finish,镜面,Chrome,清晰的金属反射带,S06,3
