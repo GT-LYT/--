@@ -25,4 +25,4 @@
 
 ## 案例研究
 
-[案例索引](案例/README.md) · [WHEEL-CASE-0001 阳明心学](案例/WHEEL-CASE-0001-阳明心学/README.md)。
+[案例索引](案例/README.md) · [WHEEL-CASE-0001 阳明心学](%E6%A1%88%E4%BE%8B/%E6%A1%88%E4%BE%8B0065-%E9%98%B3%E6%98%8E%E5%BF%83%E5%AD%A6/README.md)。
