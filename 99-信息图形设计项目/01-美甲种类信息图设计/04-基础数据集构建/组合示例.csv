@@ -1,0 +1,4 @@
+id,shape_id,color_layout_id,finish_id,purpose,status
+C01,SH05,CL02,FN01,展示杏仁形法式亮面,编辑示意
+C02,SH04,CL03,FN02,展示方圆形渐变哑光,编辑示意
+C03,SH03,CL01,FN03,展示方形纯色镜面,编辑示意
