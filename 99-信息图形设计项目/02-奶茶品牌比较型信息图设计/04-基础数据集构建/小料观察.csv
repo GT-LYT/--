@@ -1,0 +1,12 @@
+brand_id,product_id,topping,extra_price_cny,status,source_id
+coco,C01,珍珠,2,第三方单品参考,S10
+coco,C01,仙草,2,第三方单品参考,S10
+coco,C01,西米露,2,第三方单品参考,S10
+coco,C01,椰果,1,第三方单品参考,S10
+coco,C01,布丁,2,第三方单品参考,S10
+coco,C01,阿达子,2,第三方单品参考,S10
+coco,C01,鲜芋,3,第三方单品参考,S10
+coco,C01,冰淇淋,3,第三方单品参考,S10
+coco,C01,绿豆,2,第三方单品参考,S10
+ydd,Y08,大颗珍珠,,产品含料，具体额外加价待核实,S03
+ydd,Y09,小珍珠,,产品名称确认，具体额外加价待核实,S03
