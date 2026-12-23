@@ -1,0 +1,24 @@
+metric_id,entity,metric,value,unit,method,source_id
+D1a,点好茶,款数,8,款,count(drink_id),S01
+D1b,点好茶,占比,26.7,%,round(count/30*100;1),S01
+D1c,点好茶,圆心角,96,度,count*12,S01
+D2a,点奶茶,款数,8,款,count(drink_id),S01
+D2b,点奶茶,占比,26.7,%,round(count/30*100;1),S01
+D2c,点奶茶,圆心角,96,度,count*12,S01
+D3a,A2牛乳,款数,2,款,count(drink_id),S01
+D3b,A2牛乳,占比,6.7,%,round(count/30*100;1),S01
+D3c,A2牛乳,圆心角,24,度,count*12,S01
+D4a,花果奶茶,款数,4,款,count(drink_id),S01
+D4b,花果奶茶,占比,13.3,%,round(count/30*100;1),S01
+D4c,花果奶茶,圆心角,48,度,count*12,S01
+D5a,点口感,款数,5,款,count(drink_id),S01
+D5b,点口感,占比,16.7,%,round(count/30*100;1),S01
+D5c,点口感,圆心角,60,度,count*12,S01
+D6a,0茶区,款数,3,款,count(drink_id),S01
+D6b,0茶区,占比,10.0,%,round(count/30*100;1),S01
+D6c,0茶区,圆心角,36,度,count*12,S01
+D07,全部系列,款数,30,款,count(drink_id),S01
+D08,全部系列,系列数,6,类,count(distinct series),S01
+D09,点好茶与点奶茶,合计占比,53.3,%,round(16/30*100;1),S01
+D10,江苏浙江广东,合计门店,1524,家,596+504+424,S02
+D11,全部饮品,单格圆心角,12,度,360/30,S01
